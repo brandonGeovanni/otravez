@@ -1,0 +1,196 @@
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f1f5f9;
+    color: #334155;
+    min-height: 100vh;
+}
+
+/* ENCABEZADO */
+header {
+    background: linear-gradient(135deg, #0d6efd, #084298);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+    font-size: 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+    margin: 0;
+    color: #dbeafe;
+}
+
+/* CONTENEDOR PRINCIPAL */
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 25px;
+    align-items: start;
+}
+
+/* TARJETAS */
+.formulario,
+.registros {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.formulario h2,
+.registros h2 {
+    color: #0d6efd;
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 12px;
+}
+
+/* FORMULARIO */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #475569;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 4px rgba(13, 110, 253, 0.15);
+}
+
+/* BOTÓN REGISTRAR */
+button {
+    background: #0d6efd;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #084298;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(13, 110, 253, 0.25);
+}
+
+/* TABLA */
+.tabla {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+thead {
+    background: #0d6efd;
+    color: white;
+}
+
+th {
+    padding: 14px 10px;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+td {
+    padding: 13px 10px;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 14px;
+}
+
+tbody tr:hover {
+    background: #eff6ff;
+}
+
+/* MENSAJE */
+#mensaje {
+    text-align: center;
+    color: #64748b;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+/* DISEÑO RESPONSIVO */
+@media (max-width: 800px) {
+    main {
+        grid-template-columns: 1fr;
+        width: 92%;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    .formulario,
+    .registros {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 19px;
+    }
+
+    th, td {
+        padding: 10px 7px;
+        font-size: 12px;
+    }
+}
